@@ -1,0 +1,68 @@
+{
+  "agent_session_naming": true,
+  "appearance_slots_seeded": true,
+  "chrome_theme": "ghostty:stock",
+  "client_label": null,
+  "dark_chrome_theme": "ghostty:stock",
+  "downloads": {},
+  "font_fallbacks": [],
+  "font_family": "JetBrainsMono Nerd Font",
+  "font_size": 11.5,
+  "font_size_unit": "pt",
+  "generated_titles": false,
+  "interface": {
+    "fade_inactive_pane_headers": false,
+    "fade_pane_headers_in_inactive_window": false,
+    "tab_icon_color": "never",
+    "tab_icon_count": 1,
+    "tabs_fill_available_space": false,
+    "toolbar": "always"
+  },
+  "match_system_appearance": false,
+  "notice_position": "top_right",
+  "notifications": {
+    "blocked": true,
+    "done": true,
+    "error": true,
+    "play_sounds": true,
+    "program_messages": true,
+    "show_in_tabs": true,
+    "system_notifications": true,
+    "working": false
+  },
+  "pane_density": "comfortable",
+  "pane_header": "auto",
+  "pane_padding": 8.0,
+  "sidebar_open": true,
+  "sidebar_width": 263.0,
+  "terminal": {
+    "copy_on_selection": true,
+    "cursor_force": false,
+    "cursor_style": "bar",
+    "font": {
+      "bold_italic": "both",
+      "line_height": 0,
+      "spacing": 0,
+      "spacing_unit": "px",
+      "style": "regular"
+    },
+    "key_sequence_hints": true,
+    "primary_selection": false,
+    "selection_background": "theme",
+    "selection_foreground": "theme",
+    "selection_rounded": false
+  },
+  "terminal_theme": "named:stock",
+  "terminal_theme_chosen": true,
+  "terminal_theme_declared": true,
+  "ui_scale": 1.1,
+  "updates": {
+    "check": true,
+    "install_automatically": false
+  },
+  "vertical_tabs": false,
+  "window_size": [
+    2528.0,
+    1365.0
+  ]
+}
